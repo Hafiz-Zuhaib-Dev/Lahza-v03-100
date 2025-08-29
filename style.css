@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+nav {
+    background-color: #71243a;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    background-color: #71243a;
+    padding: 10px;
+}
+
+.footpera {
+    color: #fff;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+
+}
+
+#herosection {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeoPXtx0HPGbn8Ff67Th_CyPQ1EvAEYVPLuw&s');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: rgb(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    background-attachment: fixed;
+    height: 400px;
+    width: 100%;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.heropera {
+    width: 900px;
+    margin-top: 16px;
+    letter-spacing: 1.5px;
+    font-size: 18px;
+    text-align: center;
+}
+
+button {
+    margin-top: 20px;
+    background-color: #71243a;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
